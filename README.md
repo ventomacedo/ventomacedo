@@ -1,9 +1,3 @@
-<picture data-importer="bomberman">
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/maurodesouza/maurodesouza/pacman-output/bomberman-contribution-graph-dark.svg?game=bomberman">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/maurodesouza/maurodesouza/pacman-output/bomberman-contribution-graph.svg?game=bomberman">
-  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/maurodesouza/maurodesouza/pacman-output/bomberman-contribution-graph.svg?game=bomberman">
-</picture>
-
 # Olá! Eu sou o Vento.
 
 <p data-importer="text" align="left">Sou egenheiro de software com 23 anos de experiência no mercado. Graduado em Sistemas de informação pela Unibrasil e pós-graduado em Marketing Digital (MBA), tive a oportunidade de atuar em diversos segmentos de mercado, assim como projetos diversificados, tanto em complexidade quanto em tecnologias.</p>
@@ -149,10 +143,3 @@ Meus projetos em detsaque são fechados como:
         <a hre="https://unindosonhos.com.br"target="_blank">https://unindosonhos.com.br</a>
     </li>
 </ul>
-
-## Minhas estatísticas
-
-<div data-importer="stats" align="center">
-  <img src="https://raw.githubusercontent.com/maurodesouza/maurodesouza/stats-output/stats.svg?hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false&order=1" height="150" alt="stats graph"  />
-  <img src="https://raw.githubusercontent.com/maurodesouza/maurodesouza/languages-output/languages.svg?locale=en&hide_title=false&layout=default%20&card_width=320&langs_count=5&theme=dracula&hide_border=false&order=2" height="150" alt="languages graph"  />
-</div>
